@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "builder_version": "4.3.0",
-  "generated_at_utc": "2026-12-30T19:43:06Z",
+  "generated_at_utc": "2026-12-31T19:59:49Z",
   "semantics": {
     "hosts": "Exact hostnames only; legacy expanded feeds enumerate known subdomains, unknown/dynamic subdomains cannot be represented.",
     "adguard": "ABP ||domain^ rules retain domain-tree scope; bare domain rules retain exact-host scope.",
@@ -22,16 +22,16 @@
   "profiles": [
     {
       "name": "FAT",
-      "domain_count": 817308,
+      "domain_count": 817215,
       "rule_counts": {
-        "exact": 254591,
-        "tree": 562717
+        "exact": 254632,
+        "tree": 562583
       },
       "source_count": 7,
       "configured_source_count": 7,
       "failed_source_count": 0,
-      "overlap_domain_count": 353536,
-      "duration_seconds": 92.12,
+      "overlap_domain_count": 353428,
+      "duration_seconds": 101.23,
       "sources": [
         {
           "id": "hagezi-pro-plus-wildcard",
@@ -51,13 +51,13 @@
             "status": "approved_with_attribution",
             "basis": "The upstream repository publishes the list under GPL-3.0; preserve the license and attribution."
           },
-          "accepted_rules_in_feed": 284301,
-          "unique_domains": 284301,
+          "accepted_rules_in_feed": 284458,
+          "unique_domains": 284458,
           "exclusive_domains": 0,
           "exact_domains": 0,
-          "tree_domains": 284301,
+          "tree_domains": 284458,
           "notes": "Primary aggressive DNS tier; wildcard semantics retained for AdGuard.",
-          "last_success_utc": "2026-12-30T19:42:12Z",
+          "last_success_utc": "2026-12-31T19:58:50Z",
           "cache_age_days": 0
         },
         {
@@ -78,13 +78,13 @@
             "status": "approved_with_attribution",
             "basis": "The upstream legacy repository publishes the list under GPL-3.0; preserve the license and attribution."
           },
-          "accepted_rules_in_feed": 539468,
-          "unique_domains": 539468,
-          "exclusive_domains": 249795,
-          "exact_domains": 539439,
+          "accepted_rules_in_feed": 539681,
+          "unique_domains": 539681,
+          "exclusive_domains": 249836,
+          "exact_domains": 539652,
           "tree_domains": 29,
           "notes": "Enumerated known hostnames for hosts consumers; cannot cover unknown dynamic subdomains.",
-          "last_success_utc": "2026-12-30T19:42:37Z",
+          "last_success_utc": "2026-12-31T19:59:09Z",
           "cache_age_days": 0
         },
         {
@@ -105,13 +105,13 @@
             "status": "approved_with_attribution",
             "basis": "The upstream repository publishes the list under GPL-3.0; preserve the license and attribution."
           },
-          "accepted_rules_in_feed": 257684,
-          "unique_domains": 257684,
-          "exclusive_domains": 156115,
+          "accepted_rules_in_feed": 256962,
+          "unique_domains": 256962,
+          "exclusive_domains": 155593,
           "exact_domains": 0,
-          "tree_domains": 257684,
+          "tree_domains": 256962,
           "notes": "Larger threat feed companion for the FAT/high-capacity profile; not a replacement for the main tier.",
-          "last_success_utc": "2026-12-30T19:42:07Z",
+          "last_success_utc": "2026-12-31T19:58:31Z",
           "cache_age_days": 0
         },
         {
@@ -132,13 +132,13 @@
             "status": "approved_with_attribution",
             "basis": "The publisher's FAQ states that OISD lists are distributed under GNU GPL version 3."
           },
-          "accepted_rules_in_feed": 220543,
-          "unique_domains": 220543,
-          "exclusive_domains": 55446,
+          "accepted_rules_in_feed": 220803,
+          "unique_domains": 220803,
+          "exclusive_domains": 55942,
           "exact_domains": 0,
-          "tree_domains": 220543,
+          "tree_domains": 220803,
           "notes": "Official wildcard-domain form; covers unknown subdomains in AdGuard output.",
-          "last_success_utc": "2026-12-30T19:42:40Z",
+          "last_success_utc": "2026-12-31T19:59:21Z",
           "cache_age_days": 0
         },
         {
@@ -165,7 +165,7 @@
           "exact_domains": 6526,
           "tree_domains": 9,
           "notes": "CC BY 3.0; retain AdAway attribution and indicate aggregation/normalization.",
-          "last_success_utc": "2026-12-30T19:42:18Z",
+          "last_success_utc": "2026-12-31T19:58:46Z",
           "cache_age_days": 0
         },
         {
@@ -192,7 +192,7 @@
           "exact_domains": 3551,
           "tree_domains": 11,
           "notes": "Publisher explicitly permits combining this list with other lists and publishing the result; retain attribution.",
-          "last_success_utc": "2026-12-30T19:42:02Z",
+          "last_success_utc": "2026-12-31T19:58:59Z",
           "cache_age_days": 0
         },
         {
@@ -219,7 +219,7 @@
           "exact_domains": 312,
           "tree_domains": 0,
           "notes": "MIT-licensed hosts feed; preserve Hosh's copyright/license notice in project attribution.",
-          "last_success_utc": "2026-12-30T19:41:26Z",
+          "last_success_utc": "2026-12-31T19:57:59Z",
           "cache_age_days": 0
         }
       ],
@@ -230,16 +230,16 @@
     },
     {
       "name": "SLIM",
-      "domain_count": 338637,
+      "domain_count": 338997,
       "rule_counts": {
-        "exact": 74045,
-        "tree": 264592
+        "exact": 74040,
+        "tree": 264957
       },
       "source_count": 6,
       "configured_source_count": 6,
       "failed_source_count": 0,
-      "overlap_domain_count": 107721,
-      "duration_seconds": 69.62,
+      "overlap_domain_count": 107737,
+      "duration_seconds": 80.16,
       "sources": [
         {
           "id": "hagezi-light-wildcard",
@@ -259,13 +259,13 @@
             "status": "approved_with_attribution",
             "basis": "The upstream repository publishes the list under GPL-3.0; preserve the license and attribution."
           },
-          "accepted_rules_in_feed": 101812,
-          "unique_domains": 101812,
+          "accepted_rules_in_feed": 101803,
+          "unique_domains": 101803,
           "exclusive_domains": 1,
           "exact_domains": 0,
-          "tree_domains": 101812,
+          "tree_domains": 101803,
           "notes": "Compatibility-oriented primary tier.",
-          "last_success_utc": "2026-12-30T19:41:41Z",
+          "last_success_utc": "2026-12-31T19:58:19Z",
           "cache_age_days": 0
         },
         {
@@ -286,13 +286,13 @@
             "status": "approved_with_attribution",
             "basis": "The upstream legacy repository publishes the list under GPL-3.0; preserve the license and attribution."
           },
-          "accepted_rules_in_feed": 171834,
-          "unique_domains": 171834,
-          "exclusive_domains": 67973,
-          "exact_domains": 171821,
+          "accepted_rules_in_feed": 171829,
+          "unique_domains": 171829,
+          "exclusive_domains": 67968,
+          "exact_domains": 171816,
           "tree_domains": 13,
           "notes": "Enumerated known hostnames for hosts consumers.",
-          "last_success_utc": "2026-12-30T19:42:11Z",
+          "last_success_utc": "2026-12-31T19:58:54Z",
           "cache_age_days": 0
         },
         {
@@ -313,13 +313,13 @@
             "status": "approved_with_attribution",
             "basis": "The upstream repository publishes the list under GPL-3.0; preserve the license and attribution."
           },
-          "accepted_rules_in_feed": 129780,
-          "unique_domains": 129780,
-          "exclusive_domains": 120875,
+          "accepted_rules_in_feed": 129958,
+          "unique_domains": 129958,
+          "exclusive_domains": 120970,
           "exact_domains": 0,
-          "tree_domains": 129780,
+          "tree_domains": 129958,
           "notes": "Smaller threat-intelligence companion for resource-constrained profiles.",
-          "last_success_utc": "2026-12-30T19:42:05Z",
+          "last_success_utc": "2026-12-31T19:58:47Z",
           "cache_age_days": 0
         },
         {
@@ -340,13 +340,13 @@
             "status": "approved_with_attribution",
             "basis": "The publisher's FAQ states that OISD lists are distributed under GNU GPL version 3."
           },
-          "accepted_rules_in_feed": 71268,
-          "unique_domains": 71268,
-          "exclusive_domains": 37969,
+          "accepted_rules_in_feed": 71534,
+          "unique_domains": 71534,
+          "exclusive_domains": 38223,
           "exact_domains": 0,
-          "tree_domains": 71268,
+          "tree_domains": 71534,
           "notes": "Small wildcard-domain list; Big and Small are alternatives, not layers.",
-          "last_success_utc": "2026-12-30T19:42:24Z",
+          "last_success_utc": "2026-12-31T19:59:09Z",
           "cache_age_days": 0
         },
         {
@@ -373,7 +373,7 @@
           "exact_domains": 6526,
           "tree_domains": 9,
           "notes": "CC BY 3.0; retain AdAway attribution and indicate aggregation/normalization.",
-          "last_success_utc": "2026-12-30T19:42:19Z",
+          "last_success_utc": "2026-12-31T19:58:45Z",
           "cache_age_days": 0
         },
         {
@@ -400,7 +400,7 @@
           "exact_domains": 3551,
           "tree_domains": 11,
           "notes": "Publisher explicitly permits combining this list with other lists and publishing the result; retain attribution.",
-          "last_success_utc": "2026-12-30T19:42:02Z",
+          "last_success_utc": "2026-12-31T19:58:59Z",
           "cache_age_days": 0
         }
       ],
@@ -412,33 +412,33 @@
   ],
   "outputs": {
     "hosts.txt": {
-      "entries": 817307,
-      "bytes": 24279814,
-      "sha256": "f452d8996d5f5b8154464527c1b5440f47787ce63320015f04777d5f34913193",
+      "entries": 817214,
+      "bytes": 24278089,
+      "sha256": "e05aac8327bc2d7734aaf6265b601a101d78d441ccd26568e9316f5e143bff1f",
       "format": "hosts; exact hostnames (compatibility exceptions omitted)"
     },
     "abp.txt": {
-      "rules": 556641,
-      "bytes": 12361247,
-      "sha256": "30360711e1704a820bcfba433c6fc371019239bbba3063d26286d83e5aa432e3",
+      "rules": 556511,
+      "bytes": 12358971,
+      "sha256": "1dc71a6e5292572715b05ea9e7a992e98f8033f80749779e83bac149bab5303e",
       "format": "AdGuard DNS exact + domain-tree rules"
     },
     "hosts-slim.txt": {
-      "entries": 338636,
-      "bytes": 10150394,
-      "sha256": "adc3252558fee25ec00a224d33662f307d387866174d88da9b4fd2b6399c4261",
+      "entries": 338996,
+      "bytes": 10160227,
+      "sha256": "f0a7a7b4cf1009eaa0efb0f601e0758c012c9577a7eb1cc3fba77a955ab05cf0",
       "format": "hosts; exact hostnames (compatibility exceptions omitted)"
     },
     "abp-slim.txt": {
-      "rules": 266681,
-      "bytes": 5971259,
-      "sha256": "5e7ea2fbecfe19585f6ab71cb545dc9022ce71ee2b8d7d2da516490fa4a26cd7",
+      "rules": 267030,
+      "bytes": 5979032,
+      "sha256": "7c454eaabb0a9b8a57dc07624aa264dcabdca4a0770fe3f92a08b02043a39f84",
       "format": "AdGuard DNS exact + domain-tree rules"
     },
     "source-map.tsv.gz": {
-      "rows": 1797196,
-      "bytes": 14210750,
-      "sha256": "229fa0d9d01ebbe3ee735bb5dc3b3670d6eed159ffa1f4c224b51d64a51eed79",
+      "rows": 1797534,
+      "bytes": 14219629,
+      "sha256": "7bbdaae6b90872dd74a08fee6e9066aee51a50d0cc68a4086f36824108676bf0",
       "format": "gzip TSV: profile, source_id, domain, scope"
     }
   }
